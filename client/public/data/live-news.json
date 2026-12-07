@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:58:45.441Z",
+  "generatedAt": "2026-12-07T21:49:54.084Z",
   "cadenceHours": 4,
   "stories": [
     {
@@ -11,14 +11,12 @@
       "canonicalUrl": "https://iso.mit.edu/news/federal-court-issues-injunction-on-cpt-guidance",
       "publishedAt": "2026-11-20",
       "effectiveAt": null,
-      "excerpt": "On November 17, 2026, the U.S. District Court for the District of Massachusetts issued a preliminary injunction and a stay of agency action against the new guidance on F-1 Curricular Practical Training […]",
+      "excerpt": "UPDATE – December 5, 2026 – Update on MIT CPT policy for international students: In light of preliminary injunction issued by a federal court on November 17, 2026, MIT is […]",
       "topics": [
-        "status",
-        "employment"
+        "employment",
+        "university"
       ],
-      "visaTypes": [
-        "f-1"
-      ],
+      "visaTypes": [],
       "updateType": "court-development",
       "editorialState": "source-only",
       "legalState": "informational",
@@ -1313,7 +1311,7 @@
       "state": "current",
       "fetched": 0,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-07T07:58:45.441Z"
+      "lastSuccessAt": "2026-12-07T21:49:54.084Z"
     },
     {
       "sourceId": "study-in-the-states",
@@ -1321,7 +1319,7 @@
       "state": "current",
       "fetched": 10,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-07T07:58:45.441Z"
+      "lastSuccessAt": "2026-12-07T21:49:54.084Z"
     },
     {
       "sourceId": "ice-sevp",
@@ -1329,7 +1327,7 @@
       "state": "current",
       "fetched": 14,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-07T07:58:45.441Z"
+      "lastSuccessAt": "2026-12-07T21:49:54.084Z"
     },
     {
       "sourceId": "federal-register",
@@ -1337,7 +1335,7 @@
       "state": "current",
       "fetched": 7,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-07T07:58:45.441Z"
+      "lastSuccessAt": "2026-12-07T21:49:54.084Z"
     },
     {
       "sourceId": "nafsa-press",
@@ -1345,7 +1343,7 @@
       "state": "current",
       "fetched": 9,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-07T07:58:45.441Z"
+      "lastSuccessAt": "2026-12-07T21:49:54.084Z"
     },
     {
       "sourceId": "mit-iso",
@@ -1353,7 +1351,7 @@
       "state": "current",
       "fetched": 20,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-07T07:58:45.441Z"
+      "lastSuccessAt": "2026-12-07T21:49:54.084Z"
     },
     {
       "sourceId": "state-visa-news",
@@ -1363,5 +1361,5 @@
       "reason": "The source returned HTTP 403 to the collector on 2026-10-15."
     }
   ],
-  "contentHash": "e11ab2abf0138db8cd2d2c5050358deea11e232e0ea9c8ab3ec4265d27e065d9"
+  "contentHash": "be0d4d36f32f63f464a8e2f623256faf115db5c6a8a4b5de67c7ae906bdc69d9"
 }
