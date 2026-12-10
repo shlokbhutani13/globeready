@@ -1,8 +1,30 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T11:11:24.986Z",
+  "generatedAt": "2026-12-10T02:56:36.840Z",
   "cadenceHours": 4,
   "stories": [
+    {
+      "id": "auto-mit-iso-004a0de77bcc8b1865d6",
+      "sourceId": "mit-iso",
+      "publisher": "MIT International Students Office",
+      "title": "Potential impact on international students and scholars of a U.S. government shutdown",
+      "canonicalUrl": "https://iso.mit.edu/news/potential-impact-on-international-students-and-scholars-of-a-u-s-government-shutdown-3",
+      "publishedAt": "2026-12-09",
+      "effectiveAt": null,
+      "excerpt": "If members of the U.S. Congress do not pass legislation to keep the U.S. government funded beyond Friday, December 11, 2026 at 11:59 pm Eastern U.S. time, certain government agencies […]",
+      "topics": [
+        "university"
+      ],
+      "visaTypes": [],
+      "updateType": "announcement",
+      "editorialState": "source-only",
+      "legalState": "informational",
+      "sourceVerified": false,
+      "trustLabel": "From official source — not yet reviewed by GlobeReady",
+      "autoIngested": true,
+      "clusterId": "cluster-185c9866dbaa4b5fa213",
+      "relatedStoryIds": []
+    },
     {
       "id": "auto-mit-iso-0132fd2cefe8f9d93502",
       "sourceId": "mit-iso",
@@ -882,30 +904,6 @@
       "relatedStoryIds": []
     },
     {
-      "id": "auto-mit-iso-f44a72463064f9d9c5fc",
-      "sourceId": "mit-iso",
-      "publisher": "MIT International Students Office",
-      "title": "REMINDER: Obtaining Travel Signatures on Form I-20/Form DS-2019",
-      "canonicalUrl": "https://iso.mit.edu/news/obtaining-travel-signatures-on-form-i-20-form-ds-2019",
-      "publishedAt": "2023-11-20",
-      "effectiveAt": null,
-      "excerpt": "NOTE: You can leave the U.S. without a travel validation signature, but you will need one to re-enter; however, the ISO strongly advises that you secure any new documents prior […]",
-      "topics": [
-        "status",
-        "travel-entry",
-        "university"
-      ],
-      "visaTypes": [],
-      "updateType": "announcement",
-      "editorialState": "source-only",
-      "legalState": "informational",
-      "sourceVerified": false,
-      "trustLabel": "From official source — not yet reviewed by GlobeReady",
-      "autoIngested": true,
-      "clusterId": "cluster-2a78b7730d8e04a29df0",
-      "relatedStoryIds": []
-    },
-    {
       "id": "auto-federal-register-2a2d92ad4a9fc041bca7",
       "sourceId": "federal-register",
       "publisher": "Federal Register",
@@ -1311,7 +1309,7 @@
       "state": "current",
       "fetched": 0,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-09T11:11:24.986Z"
+      "lastSuccessAt": "2026-12-10T02:56:36.840Z"
     },
     {
       "sourceId": "study-in-the-states",
@@ -1319,7 +1317,7 @@
       "state": "current",
       "fetched": 10,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-09T11:11:24.986Z"
+      "lastSuccessAt": "2026-12-10T02:56:36.840Z"
     },
     {
       "sourceId": "ice-sevp",
@@ -1327,7 +1325,7 @@
       "state": "current",
       "fetched": 14,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-09T11:11:24.986Z"
+      "lastSuccessAt": "2026-12-10T02:56:36.840Z"
     },
     {
       "sourceId": "federal-register",
@@ -1335,7 +1333,7 @@
       "state": "current",
       "fetched": 7,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-09T11:11:24.986Z"
+      "lastSuccessAt": "2026-12-10T02:56:36.840Z"
     },
     {
       "sourceId": "nafsa-press",
@@ -1343,7 +1341,7 @@
       "state": "current",
       "fetched": 9,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-09T11:11:24.986Z"
+      "lastSuccessAt": "2026-12-10T02:56:36.840Z"
     },
     {
       "sourceId": "mit-iso",
@@ -1351,7 +1349,7 @@
       "state": "current",
       "fetched": 20,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-09T11:11:24.986Z"
+      "lastSuccessAt": "2026-12-10T02:56:36.840Z"
     },
     {
       "sourceId": "state-visa-news",
@@ -1361,5 +1359,5 @@
       "reason": "The source returned HTTP 403 to the collector on 2026-10-15."
     }
   ],
-  "contentHash": "e29a2c2dacf27b63664004ec96195f3771383f599aa856c31d0c88cbc8846e08"
+  "contentHash": "8f19bfaa0706f0d8a295af204f5136cc32b5094ef00c2ee0c1de801a2dd76c37"
 }
