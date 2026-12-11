@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-10T19:35:58.205Z",
+  "generatedAt": "2026-12-11T10:11:20.495Z",
   "cadenceHours": 4,
   "stories": [
     {
@@ -1309,7 +1309,7 @@
       "state": "current",
       "fetched": 0,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-10T19:35:58.205Z"
+      "lastSuccessAt": "2026-12-11T10:11:20.495Z"
     },
     {
       "sourceId": "study-in-the-states",
@@ -1317,7 +1317,7 @@
       "state": "current",
       "fetched": 10,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-10T19:35:58.205Z"
+      "lastSuccessAt": "2026-12-11T10:11:20.495Z"
     },
     {
       "sourceId": "ice-sevp",
@@ -1325,7 +1325,7 @@
       "state": "current",
       "fetched": 14,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-10T19:35:58.205Z"
+      "lastSuccessAt": "2026-12-11T10:11:20.495Z"
     },
     {
       "sourceId": "federal-register",
@@ -1333,7 +1333,7 @@
       "state": "current",
       "fetched": 7,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-10T19:35:58.205Z"
+      "lastSuccessAt": "2026-12-11T10:11:20.495Z"
     },
     {
       "sourceId": "nafsa-press",
@@ -1341,14 +1341,17 @@
       "state": "current",
       "fetched": 9,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-10T19:35:58.205Z"
+      "lastSuccessAt": "2026-12-11T10:11:20.495Z"
     },
     {
       "sourceId": "mit-iso",
       "name": "MIT International Students Office",
-      "state": "current",
-      "fetched": 20,
+      "state": "failed",
+      "fetched": 0,
+      "retained": 20,
       "attempts": 3,
+      "error": "Source returned HTTP status 403.",
+      "failedSince": "2026-12-11T10:11:20.495Z",
       "lastSuccessAt": "2026-12-10T19:35:58.205Z"
     },
     {
@@ -1359,5 +1362,5 @@
       "reason": "The source returned HTTP 403 to the collector on 2026-10-15."
     }
   ],
-  "contentHash": "2d263660ac1c77fa9edcadf9f015a5f0023375ab596927f0b4d2b10ea85aa88b"
+  "contentHash": "5515334bc8af2cc4543dc4f31851c2c9c06cef3f8f2d319845e9064bd3d7e01a"
 }
