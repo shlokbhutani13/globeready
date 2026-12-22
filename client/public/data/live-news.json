@@ -1,8 +1,35 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T17:52:32.619Z",
+  "generatedAt": "2026-12-22T02:06:25.823Z",
   "cadenceHours": 4,
   "stories": [
+    {
+      "id": "auto-uscis-news-0467da26a6574d091632",
+      "sourceId": "uscis-news",
+      "publisher": "U.S. Citizenship and Immigration Services",
+      "title": "HSI, USCIS, Interagency Partners Conduct STEM OPT Compliance Operation in National Capital Region",
+      "canonicalUrl": "https://www.uscis.gov/newsroom/news-releases/hsi-uscis-interagency-partners-conduct-stem-opt-compliance-operation-in-national-capital-region",
+      "publishedAt": "2026-12-21",
+      "effectiveAt": null,
+      "excerpt": "U.S Immigration and Customs Enforcement’s Homeland Security Investigations announced a coordinated compliance operation involving employers participating in the Science, Technology, Engineering and Mathematics Optional Practical Training program.",
+      "topics": [
+        "status",
+        "employment"
+      ],
+      "visaTypes": [],
+      "updateType": "announcement",
+      "editorialState": "source-only",
+      "legalState": "informational",
+      "sourceVerified": false,
+      "trustLabel": "From official source — not yet reviewed by GlobeReady",
+      "autoIngested": true,
+      "image": {
+        "url": "https://www.uscis.gov/sites/default/files/images/social-media/OPA-SM_USCISonBlue_FB_1200x627_V1.png",
+        "alt": "HSI, USCIS, Interagency Partners Conduct STEM OPT Compliance Operation in National Capital Region"
+      },
+      "clusterId": "cluster-1117c11e82a65b19d4d4",
+      "relatedStoryIds": []
+    },
     {
       "id": "auto-mit-iso-004a0de77bcc8b1865d6",
       "sourceId": "mit-iso",
@@ -1307,9 +1334,9 @@
       "sourceId": "uscis-news",
       "name": "U.S. Citizenship and Immigration Services",
       "state": "current",
-      "fetched": 0,
+      "fetched": 1,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-21T17:52:32.619Z"
+      "lastSuccessAt": "2026-12-22T02:06:25.823Z"
     },
     {
       "sourceId": "study-in-the-states",
@@ -1317,7 +1344,7 @@
       "state": "current",
       "fetched": 10,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-21T17:52:32.619Z"
+      "lastSuccessAt": "2026-12-22T02:06:25.823Z"
     },
     {
       "sourceId": "ice-sevp",
@@ -1325,7 +1352,7 @@
       "state": "current",
       "fetched": 14,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-21T17:52:32.619Z"
+      "lastSuccessAt": "2026-12-22T02:06:25.823Z"
     },
     {
       "sourceId": "federal-register",
@@ -1333,7 +1360,7 @@
       "state": "current",
       "fetched": 7,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-21T17:52:32.619Z"
+      "lastSuccessAt": "2026-12-22T02:06:25.823Z"
     },
     {
       "sourceId": "nafsa-press",
@@ -1341,7 +1368,7 @@
       "state": "current",
       "fetched": 9,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-21T17:52:32.619Z"
+      "lastSuccessAt": "2026-12-22T02:06:25.823Z"
     },
     {
       "sourceId": "mit-iso",
@@ -1362,5 +1389,5 @@
       "reason": "The source returned HTTP 403 to the collector on 2026-10-15."
     }
   ],
-  "contentHash": "6da3d5c6ed3573fffb4da375ef7d7bb3a519f7ea9e9b51bf52952e03f899ae1a"
+  "contentHash": "7de3c00cfeacaf8039c20385a7e44de3bbe517eaf748eae274cd33831214aa46"
 }
