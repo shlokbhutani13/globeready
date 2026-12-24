@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T00:15:10.126Z",
+  "generatedAt": "2026-12-24T06:03:38.660Z",
   "totalStories": 57,
   "sources": [
     {
@@ -9,7 +9,7 @@
       "state": "current",
       "fetched": 1,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-24T00:15:10.126Z"
+      "lastSuccessAt": "2026-12-24T06:03:38.660Z"
     },
     {
       "sourceId": "study-in-the-states",
@@ -17,7 +17,7 @@
       "state": "current",
       "fetched": 10,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-24T00:15:10.126Z"
+      "lastSuccessAt": "2026-12-24T06:03:38.660Z"
     },
     {
       "sourceId": "ice-sevp",
@@ -25,14 +25,16 @@
       "state": "current",
       "fetched": 14,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-24T00:15:10.126Z"
+      "lastSuccessAt": "2026-12-24T06:03:38.660Z"
     },
     {
       "sourceId": "federal-register",
       "name": "Federal Register",
-      "state": "current",
-      "fetched": 7,
-      "attempts": 1,
+      "state": "blocked-by-robots",
+      "fetched": 0,
+      "retained": 4,
+      "reason": "Collection is blocked by the source's robots.txt policy.",
+      "failedSince": "2026-12-24T06:03:38.660Z",
       "lastSuccessAt": "2026-12-24T00:15:10.126Z"
     },
     {
@@ -41,7 +43,7 @@
       "state": "current",
       "fetched": 9,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-24T00:15:10.126Z"
+      "lastSuccessAt": "2026-12-24T06:03:38.660Z"
     },
     {
       "sourceId": "mit-iso",
