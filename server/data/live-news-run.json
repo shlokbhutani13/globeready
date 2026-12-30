@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-30T16:01:15.156Z",
+  "generatedAt": "2026-12-30T22:01:39.270Z",
   "totalStories": 57,
   "sources": [
     {
@@ -9,7 +9,7 @@
       "state": "current",
       "fetched": 1,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-30T16:01:15.156Z"
+      "lastSuccessAt": "2026-12-30T22:01:39.270Z"
     },
     {
       "sourceId": "study-in-the-states",
@@ -17,7 +17,7 @@
       "state": "current",
       "fetched": 10,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-30T16:01:15.156Z"
+      "lastSuccessAt": "2026-12-30T22:01:39.270Z"
     },
     {
       "sourceId": "ice-sevp",
@@ -25,7 +25,7 @@
       "state": "current",
       "fetched": 14,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-30T16:01:15.156Z"
+      "lastSuccessAt": "2026-12-30T22:01:39.270Z"
     },
     {
       "sourceId": "federal-register",
@@ -33,7 +33,7 @@
       "state": "current",
       "fetched": 7,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-30T16:01:15.156Z"
+      "lastSuccessAt": "2026-12-30T22:01:39.270Z"
     },
     {
       "sourceId": "nafsa-press",
@@ -41,7 +41,7 @@
       "state": "current",
       "fetched": 9,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-30T16:01:15.156Z"
+      "lastSuccessAt": "2026-12-30T22:01:39.270Z"
     },
     {
       "sourceId": "mit-iso",
