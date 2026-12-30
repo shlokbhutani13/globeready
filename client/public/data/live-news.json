@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-29T22:12:04.231Z",
+  "generatedAt": "2026-12-30T06:10:24.360Z",
   "cadenceHours": 4,
   "stories": [
     {
@@ -1336,7 +1336,7 @@
       "state": "current",
       "fetched": 1,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-29T22:12:04.231Z"
+      "lastSuccessAt": "2026-12-30T06:10:24.360Z"
     },
     {
       "sourceId": "study-in-the-states",
@@ -1344,7 +1344,7 @@
       "state": "current",
       "fetched": 10,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-29T22:12:04.231Z"
+      "lastSuccessAt": "2026-12-30T06:10:24.360Z"
     },
     {
       "sourceId": "ice-sevp",
@@ -1352,7 +1352,7 @@
       "state": "current",
       "fetched": 14,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-29T22:12:04.231Z"
+      "lastSuccessAt": "2026-12-30T06:10:24.360Z"
     },
     {
       "sourceId": "federal-register",
@@ -1360,7 +1360,7 @@
       "state": "current",
       "fetched": 7,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-29T22:12:04.231Z"
+      "lastSuccessAt": "2026-12-30T06:10:24.360Z"
     },
     {
       "sourceId": "nafsa-press",
@@ -1368,7 +1368,7 @@
       "state": "current",
       "fetched": 9,
       "attempts": 1,
-      "lastSuccessAt": "2026-12-29T22:12:04.231Z"
+      "lastSuccessAt": "2026-12-30T06:10:24.360Z"
     },
     {
       "sourceId": "mit-iso",
@@ -1389,5 +1389,5 @@
       "reason": "The source returned HTTP 403 to the collector on 2026-10-15."
     }
   ],
-  "contentHash": "4e0bff61d509102a69a6b4a0348cbf2bfb5117aa856b8d1c100a1d88bac15b8f"
+  "contentHash": "700a528d835c6835ca0146e9a4dcf32ae7edcc82fb9d45a52e752856868f9685"
 }
